@@ -1,6 +1,5 @@
-Welcome to the ChatWEB wiki!
-
 # Schema di funzinamento
+![image](https://user-images.githubusercontent.com/56297329/71602129-01c41c00-2b57-11ea-9dc4-e82ee189dab9.png)
 
 1. Client si collega a server usando `<indirizzo IP>:8080/ChatWeb`
 
