@@ -13,7 +13,7 @@ Il protocollo HTTP non permette al server di aggiornare lo stato del client in m
 
 Per superare questa limitazione e' stato introdotto il **WebSocket** che non e' altro che un socket di tipo TCP avviato tramite il protocollo HTTP.
 
-In questo modo il client riceve i messaggi da altri utenti tramite il WebSocket e quindi aggiorna la finestra CHAT man mano i messaggi arrivano.
+In questo modo il client riceve i messaggi da altri utenti tramite il WebSocket e quindi aggiorna la finestra CHAT man mano che i messaggi arrivano.
 
 Essendo il WebSocket una connessione bidirezionale, viene usata anche per l'invio del nuovo messaggio da parte dell'utente al server.
 
@@ -22,6 +22,7 @@ Il servlet e' usato per generare una pagina HTML dinamica, cioe' viene generata 
 
 Una volta che la pagina CHAT viene inviata dal server e quindi ricevuta dal client, viene eseguito il codice Javascript nella pagina che richiede la connessione con il server mediante un WebSocket.
 
+N.B. in questa implementazione, non si e' usato un servlet nel senso stretto... ma di una pagina JSP che poi viene tradotta in un  servlet.
 ## Web Server e WebSocket
 Quando il Web Server riceve la richiesta da parte del Client di connessione mediante WebSocket, il Web Server avvia un nuovo Thread in cui viene eseguito la logica di gestione del WebSocket (ChatWorker).
 
